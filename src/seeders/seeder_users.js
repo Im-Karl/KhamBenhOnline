@@ -6,13 +6,15 @@ module.exports = {
       email: 'admin@gmail.com',
       password: '123456',
       firstName: 'PAK',
-      lastName: 'Karl',
+      lastName: 'Karl', 
       address: 'USA',
+      phonenumber: '1234567890',
       gender: 1,
-      typeRole: 'ROLE',
-      keyRole: 'R1',
+      image: '',
+      roleId: 'R1', 
+      positionId: 'doctor',
       createdAt: new Date(),
-      updatedAt: new Date(),
+      updatedAt: new Date()
     }])
   },
 
